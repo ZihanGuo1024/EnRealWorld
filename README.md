@@ -4,7 +4,7 @@
 
 <a href="https://zihanguo1024.github.io/EnRealWorld/"><img src="docs/assets/readme/website.svg" alt="Project Website"></a>
 <a href="https://zihanguo1024.github.io/EnRealWorld/#project-preview-video"><img src="docs/assets/readme/video.svg" alt="Play the full project video"></a>
-<img src="docs/assets/readme/arxiv.svg" alt="arXiv (forthcoming)">
+<a href="docs/EnRealWorld.pdf"><img src="docs/assets/readme/paper.svg" alt="Read the paper (PDF)"></a>
 <a href="#quickstart"><img src="docs/assets/readme/quickstart.svg" alt="Quickstart"></a>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](#install)
