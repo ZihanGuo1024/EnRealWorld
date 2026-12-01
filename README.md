@@ -4,7 +4,7 @@
 
 <a href="https://zihanguo1024.github.io/EnRealWorld/"><img src="docs/assets/readme/website.svg" alt="Project Website"></a>
 <a href="https://zihanguo1024.github.io/EnRealWorld/#project-preview-video"><img src="docs/assets/readme/video.svg" alt="Play the full project video"></a>
-<a href="docs/EnRealWorld.pdf"><img src="docs/assets/readme/paper.svg" alt="Read the paper (PDF)"></a>
+<a href="https://arxiv.org/abs/2611.36327"><img src="docs/assets/readme/paper.svg" alt="Read the paper on arXiv"></a>
 <a href="#quickstart"><img src="docs/assets/readme/quickstart.svg" alt="Quickstart"></a>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](#install)
@@ -154,23 +154,10 @@ EnRealWorld's code and documentation are available under the [MIT License](LICEN
 ## 📖 Citation
 
 ```bibtex
-@misc{guo2026enrealworld,
-  title  = {{EnRealWorld}: 4D World Creation as Agentic Engineering},
-  author = {Guo, Zihan and
-            Song, Yuanyi and
-            Yuan, Yuan and
-            Cui, Zicai and
-            Zeng, Chenxi and
-            Shao, Shuai and
-            Li, Haoyuan and
-            Cao, Qihang and
-            Xu, Zunnan and
-            Zhou, Dongzhan and
-            Zhou, Ming and
-            Lin, Jianghao and
-            Li, Yang and
-            Zhang, Weinan},
-  year   = {2026},
-  url    = {https://zihanguo1024.github.io/EnRealWorld/}
+@article{guo2026enrealworld,
+  title={{EnRealWorld}: 4D World Creation as Agentic Engineering},
+  author={Guo, Zihan and Song, Yuanyi and Yuan, Yuan and Cui, Zicai and Zeng, Chenxi and Shao, Shuai and Li, Haoyuan and Cao, Qihang and Xu, Zunnan and Zhou, Dongzhan and Zhou, Ming and Lin, Jianghao and Li, Yang and Zhang, Weinan},
+  journal={arXiv preprint arXiv:2611.36327},
+  year={2026}
 }
 ```

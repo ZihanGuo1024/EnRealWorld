@@ -34,3 +34,39 @@ authors:
 version: 0.4.0
 repository-code: https://github.com/ZihanGuo1024/EnRealWorld
 license: MIT
+preferred-citation:
+  type: article
+  journal: "arXiv preprint arXiv:2611.36327"
+  title: "EnRealWorld: 4D World Creation as Agentic Engineering"
+  authors:
+    - family-names: Guo
+      given-names: Zihan
+    - family-names: Song
+      given-names: Yuanyi
+    - family-names: Yuan
+      given-names: Yuan
+    - family-names: Cui
+      given-names: Zicai
+    - family-names: Zeng
+      given-names: Chenxi
+    - family-names: Shao
+      given-names: Shuai
+    - family-names: Li
+      given-names: Haoyuan
+    - family-names: Cao
+      given-names: Qihang
+    - family-names: Xu
+      given-names: Zunnan
+    - family-names: Zhou
+      given-names: Dongzhan
+    - family-names: Zhou
+      given-names: Ming
+    - family-names: Lin
+      given-names: Jianghao
+    - family-names: Li
+      given-names: Yang
+    - family-names: Zhang
+      given-names: Weinan
+  year: 2026
+  doi: 10.48550/arXiv.2611.36327
+  url: https://arxiv.org/abs/2611.36327
